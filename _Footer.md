@@ -1,4 +1,4 @@
 ### Pages
-[[Enabling metrics]]
+[[Metrics]]
 
-[[Enabling tracing]]
+[[Tracing]]
