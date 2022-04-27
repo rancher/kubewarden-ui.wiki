@@ -1,8 +1,6 @@
-# Enabling metrics
+Rancher has a Cluster Tool for Monitoring that uses Grafana and Prometheus. You can utilize this tool and integrate it with Kubewarden to view certain metrics pertaining to a given policy.
 
 > _Note_: You will need a cluster with at least 4 cores to install the Monitoring tool.
-
-Rancher has a Cluster Tool for Monitoring that uses Grafana and Prometheus. You can utilize this tool and integrate it with Kubewarden to view certain metrics pertaining to a given policy.
 
 ## **Metrics Prerequisites**
 
