@@ -1,3 +1,4 @@
-#### Pages
+### Pages
 [[Enabling metrics]]
+
 [[Enabling tracing]]
