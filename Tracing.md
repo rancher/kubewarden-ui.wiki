@@ -54,7 +54,7 @@ policyServer:
     enabled: True
     tracing:
       jaeger:
-        endpoint: "all-in-one-collector.jaeger.svc.cluster.local:14250"
+        endpoint: "all-in-one-collector.jaeger.svc:14250"
 ```
 
 The `all-in-one-collector` is the service we installed under the `jaeger` namespace. `cluster.local` is optional.
@@ -72,7 +72,7 @@ For instance:
 ```yml
 exporters:
   jaeger:
-    endpoint: all-in-one-collector.jaeger.svc.cluster.local:14250
+    endpoint: all-in-one-collector.jaeger.svc:14250
     tls:
       insecure: true
 ```
