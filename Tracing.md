@@ -42,7 +42,7 @@ EOF
 
 > This strategy is meant to be used only for development, testing, and demo purposes
 
-## Update `kubewarden-controller` with Jaeger endpoint
+### Update `kubewarden-controller` with Jaeger endpoint
 
 As we did in a [previous step](#3-enable-telemetry-for-your-kubewarden-controller-resource), you will need to edit your `kubewarden-controller` resource to add the Jaeger endpoint `all-in-one-collector.jaeger.svc.cluster.local:14250`.
 
@@ -59,7 +59,7 @@ policyServer:
 
 The `all-in-one-collector` is the service we installed under the `jaeger` namespace. `cluster.local` is optional.
 
-## Update OpenTelemetryCollectors
+### Update OpenTelemetryCollectors
 
 The last step is to update our OpenTelemetryCollector sidecar with the `tls` property to `insecure: true`.
 
