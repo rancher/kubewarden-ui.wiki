@@ -4,7 +4,7 @@ We will use [Jaeger](https://www.jaegertracing.io/) -- used to receive, store an
 
 ## Install Jaeger
 
-> **NOTE**: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.29.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.29.0)
+> **NOTE**: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.28.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.28.0)
 
 > Adapted from [here](https://docs.kubewarden.io/operator-manual/telemetry/tracing/01-quickstart.html)
 
