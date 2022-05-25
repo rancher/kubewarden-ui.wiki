@@ -59,7 +59,7 @@ policyServer:
 
 > **Note**: Regardless if your cluster is downstream or "local" the `endpoint` needs `cluster.local` to connect properly.
 
-The `all-in-one-collector` is the service we installed under the `jaeger` namespace. `cluster.local` is optional.
+The `all-in-one-collector` is the service we installed under the `jaeger` namespace.
 
 ### Update OpenTelemetryCollectors
 
