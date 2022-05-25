@@ -12,7 +12,7 @@ We first need to add the helm repository that contains the [Jaeger Operator](htt
 https://jaegertracing.github.io/helm-charts
 ```
 
-> **NOTE**: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.28.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.28.0)
+> ***NOTE***: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.28.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.28.0)
 
 You can add them with the UI as we did in [previous steps](#1-installing-from-the-ui) or with `kubectl`.
 
