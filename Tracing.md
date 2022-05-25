@@ -4,8 +4,6 @@ We will use [Jaeger](https://www.jaegertracing.io/) -- used to receive, store an
 
 ## Install Jaeger
 
-> **NOTE**: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.28.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.28.0)
-
 > Adapted from [here](https://docs.kubewarden.io/operator-manual/telemetry/tracing/01-quickstart.html)
 
 We first need to add the helm repository that contains the [Jaeger Operator](https://github.com/jaegertracing/jaeger-operator) charts.
@@ -13,6 +11,8 @@ We first need to add the helm repository that contains the [Jaeger Operator](htt
 ```sh
 https://jaegertracing.github.io/helm-charts
 ```
+
+> **NOTE**: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.28.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.28.0)
 
 You can add them with the UI as we did in [previous steps](#1-installing-from-the-ui) or with `kubectl`.
 
