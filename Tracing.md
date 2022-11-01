@@ -2,6 +2,11 @@ Tracing allows to collect fine grained details about policy evaluations. It can 
 
 We will use [Jaeger](https://www.jaegertracing.io/) -- used to receive, store and visualize trace events.
 
+## Prerequisites
+
+Cert-Manager and OpenTelemetry are required.
+Follow [these instructions](https://docs.kubewarden.io/quick-start#installation) to install `cert-manager`. Once that is complete you will need to [install the OpenTelemetry operator](https://docs.kubewarden.io/operator-manual/telemetry/opentelemetry/quickstart#install-opentelemetry) 
+
 ## Install Jaeger
 
 > Adapted from [here](https://docs.kubewarden.io/operator-manual/telemetry/tracing/01-quickstart.html)
