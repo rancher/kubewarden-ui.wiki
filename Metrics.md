@@ -4,7 +4,7 @@ Rancher has a Cluster Tool for Monitoring that uses Grafana and Prometheus. You 
 
 ## **Metrics Prerequisites**
 
-The OpenTelemetry Operator is necessary to manage the automatic injection of the OpenTelemetry Collector sidecar inside of the PolicyServer pod. This requires [`cert-manager`](https://cert-manager.io/docs/installation/) to be installed inside of the cluster, we covered both installations in a [previous step](#kubewarden-prerequisites).
+The OpenTelemetry Operator is necessary to manage the automatic injection of the OpenTelemetry Collector sidecar inside of the PolicyServer pod. This requires [`cert-manager`](https://cert-manager.io/docs/installation/) to be installed inside of the cluster, follow the [documentation](https://docs.kubewarden.io/quick-start#installation) for installation steps.
 
 ## **Install Metrics**
 
