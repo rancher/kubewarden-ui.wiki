@@ -4,20 +4,17 @@ We will use [Jaeger](https://www.jaegertracing.io/) -- used to receive, store an
 
 ## Prerequisites
 
-Cert-Manager and OpenTelemetry are required.
-Follow [these instructions](https://docs.kubewarden.io/quick-start#installation) to install `cert-manager`. Once that is complete you will need to [install the OpenTelemetry operator](https://docs.kubewarden.io/operator-manual/telemetry/opentelemetry/quickstart#install-opentelemetry) 
+OpenTelemetry is required. Follow these instructions [install the OpenTelemetry operator](https://docs.kubewarden.io/next/howtos/telemetry/opentelemetry-qs#install-opentelemetry).
 
 ## Install Jaeger
 
-> Adapted from [here](https://docs.kubewarden.io/operator-manual/telemetry/tracing/01-quickstart.html)
+> Adapted from [here](https://docs.kubewarden.io/next/howtos/telemetry/tracing-qs)
 
 We first need to add the helm repository that contains the [Jaeger Operator](https://github.com/jaegertracing/jaeger-operator) charts.
 
 ```sh
 https://jaegertracing.github.io/helm-charts
 ```
-
-> ***NOTE***: Due to [this issue](https://github.com/jaegertracing/helm-charts/issues/351) - the `jaeger-operator` must be installed with version [2.28.0](https://github.com/jaegertracing/helm-charts/releases/tag/jaeger-operator-2.28.0)
 
 You can add them with the UI as we did in [previous steps](#1-installing-from-the-ui) or with `kubectl`.
 
