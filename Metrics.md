@@ -4,7 +4,7 @@ Rancher has a Cluster Tool for Monitoring that uses Grafana and Prometheus. You 
 
 ## Prerequisites
 
-Cert-Manager and OpenTelemetry are required.
+OpenTelemetry is required.
 Follow these instructions [install the OpenTelemetry operator](https://docs.kubewarden.io/next/howtos/telemetry/opentelemetry-qs#install-opentelemetry).
 
 ## **Install Metrics**
