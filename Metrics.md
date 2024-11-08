@@ -5,7 +5,7 @@ Rancher has a Cluster Tool for Monitoring that uses Grafana and Prometheus. You 
 ## Prerequisites
 
 Cert-Manager and OpenTelemetry are required.
-Follow [these instructions](https://docs.kubewarden.io/quick-start#installation) to install `cert-manager`. Once that is complete you will need to [install the OpenTelemetry operator](https://docs.kubewarden.io/operator-manual/telemetry/opentelemetry/quickstart#install-opentelemetry).
+Follow these instructions [install the OpenTelemetry operator](https://docs.kubewarden.io/next/howtos/telemetry/opentelemetry-qs#install-opentelemetry).
 
 ## **Install Metrics**
 
@@ -14,7 +14,7 @@ Follow [these instructions](https://docs.kubewarden.io/quick-start#installation)
   - Edit the YAML to include a Service Monitor for Kubewarden
   - You need to specify the correct namespace where you installed Kubewarden
 
-> Adapted from [here](https://docs.kubewarden.io/operator-manual/telemetry/metrics/01-quickstart.html#install-prometheus)
+> Adapted from [here](https://docs.kubewarden.io/next/howtos/telemetry/metrics-qs#install-prometheus)
 
 ```yml
 prometheus:
